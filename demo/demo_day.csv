@@ -1,0 +1,7 @@
+product,target_qty,low_threshold,refill,damaged,sold_qty,true_opening,true_closing
+soda,10,3,0,0,2,5,3
+water,10,3,2,0,0,2,4
+juice,10,3,0,0,0,7,5
+milk,10,3,0,0,4,4,0
+chips,10,3,0,1,1,4,2
+coffee,10,3,0,0,0,9,9

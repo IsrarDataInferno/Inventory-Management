@@ -1,0 +1,121 @@
+product,true_open,ai_open,true_close,ai_close,true_status,ai_status,true_shortage,ai_shortage
+soda,4,2,2,2,Low stock,Low stock,False,False
+water,7,7,3,3,Low stock,Low stock,False,False
+juice,6,6,0,0,Sold out,Sold out,True,True
+milk,4,4,0,0,Sold out,Sold out,True,True
+chips,6,7,6,7,Healthy,Healthy,False,False
+coffee,4,4,0,0,Sold out,Sold out,True,True
+soda,5,2,5,2,Healthy,Low stock,False,False
+water,6,6,3,3,Low stock,Low stock,True,True
+juice,7,7,4,4,Healthy,Healthy,False,False
+milk,4,4,2,2,Low stock,Low stock,False,False
+chips,5,5,2,2,Low stock,Low stock,False,False
+coffee,6,5,0,1,Sold out,Low stock,True,False
+soda,5,4,0,0,Sold out,Sold out,True,True
+water,5,5,2,3,Low stock,Low stock,True,True
+juice,7,6,0,0,Sold out,Sold out,False,False
+milk,5,5,5,5,Healthy,Healthy,False,False
+chips,5,4,2,2,Low stock,Low stock,True,True
+coffee,6,4,6,4,Healthy,Healthy,False,False
+soda,4,2,4,2,Healthy,Low stock,False,False
+water,11,8,0,0,Sold out,Sold out,False,False
+juice,6,3,0,0,Sold out,Sold out,False,False
+milk,4,3,2,1,Low stock,Low stock,False,False
+chips,4,4,4,4,Healthy,Healthy,False,False
+coffee,7,9,7,7,Healthy,Healthy,False,True
+soda,6,6,0,0,Sold out,Sold out,False,False
+water,7,5,0,0,Sold out,Sold out,True,False
+juice,7,8,4,4,Healthy,Healthy,False,False
+milk,5,5,2,2,Low stock,Low stock,False,False
+chips,4,4,2,2,Low stock,Low stock,False,False
+coffee,6,6,0,0,Sold out,Sold out,True,True
+soda,6,6,2,2,Low stock,Low stock,True,True
+water,5,5,2,3,Low stock,Low stock,True,True
+juice,9,8,0,0,Sold out,Sold out,True,True
+milk,6,6,2,2,Low stock,Low stock,True,True
+chips,4,4,2,2,Low stock,Low stock,False,False
+coffee,7,7,4,4,Healthy,Healthy,False,False
+soda,7,6,3,2,Low stock,Low stock,True,True
+water,8,8,0,0,Sold out,Sold out,True,True
+juice,4,3,2,2,Low stock,Low stock,False,False
+milk,6,5,0,0,Sold out,Sold out,True,True
+chips,4,4,2,2,Low stock,Low stock,False,False
+coffee,5,7,0,0,Sold out,Sold out,True,True
+soda,6,10,6,8,Healthy,Healthy,False,True
+water,7,7,0,0,Sold out,Sold out,True,True
+juice,6,2,3,0,Low stock,Sold out,True,True
+milk,5,4,5,4,Healthy,Healthy,False,False
+chips,5,5,3,3,Low stock,Low stock,False,False
+coffee,5,6,0,1,Sold out,Low stock,True,True
+soda,8,7,6,7,Healthy,Healthy,False,False
+water,9,8,5,4,Healthy,Healthy,False,False
+juice,6,7,3,4,Low stock,Healthy,True,True
+milk,4,3,2,1,Low stock,Low stock,False,False
+chips,6,8,6,8,Healthy,Healthy,False,False
+coffee,6,8,4,5,Healthy,Healthy,False,False
+soda,6,9,6,4,Healthy,Healthy,False,True
+water,12,5,0,0,Sold out,Sold out,False,False
+juice,5,5,5,5,Healthy,Healthy,False,False
+milk,5,5,2,2,Low stock,Low stock,False,False
+chips,5,4,5,4,Healthy,Healthy,False,False
+coffee,6,6,6,5,Healthy,Healthy,False,False
+soda,4,3,2,3,Low stock,Low stock,False,False
+water,6,6,2,2,Low stock,Low stock,False,False
+juice,6,4,3,4,Low stock,Healthy,True,False
+milk,6,4,2,2,Low stock,Low stock,True,False
+chips,5,4,5,5,Healthy,Healthy,False,False
+coffee,8,7,0,0,Sold out,Sold out,True,True
+soda,8,8,8,7,Healthy,Healthy,False,False
+water,6,6,6,6,Healthy,Healthy,False,False
+juice,7,7,4,4,Healthy,Healthy,True,True
+milk,6,5,0,0,Sold out,Sold out,True,True
+chips,6,6,4,5,Healthy,Healthy,False,False
+coffee,5,5,0,0,Sold out,Sold out,True,True
+soda,5,5,0,0,Sold out,Sold out,True,True
+water,7,7,7,7,Healthy,Healthy,False,False
+juice,7,4,2,2,Low stock,Low stock,False,False
+milk,5,4,5,4,Healthy,Healthy,False,False
+chips,4,4,0,0,Sold out,Sold out,True,True
+coffee,6,6,2,3,Low stock,Low stock,True,True
+soda,7,4,7,4,Healthy,Healthy,False,False
+water,8,4,4,0,Healthy,Sold out,False,False
+juice,6,6,3,3,Low stock,Low stock,False,False
+milk,6,5,0,0,Sold out,Sold out,False,False
+chips,5,5,3,3,Low stock,Low stock,False,False
+coffee,7,9,3,5,Low stock,Healthy,True,True
+soda,5,4,3,3,Low stock,Low stock,False,False
+water,7,7,0,0,Sold out,Sold out,False,False
+juice,7,6,0,0,Sold out,Sold out,False,False
+milk,6,5,3,3,Low stock,Low stock,True,True
+chips,6,7,2,2,Low stock,Low stock,True,True
+coffee,7,8,7,7,Healthy,Healthy,False,False
+soda,8,7,8,7,Healthy,Healthy,False,False
+water,4,4,2,2,Low stock,Low stock,False,False
+juice,8,5,8,5,Healthy,Healthy,False,False
+milk,4,5,2,2,Low stock,Low stock,False,False
+chips,4,4,2,2,Low stock,Low stock,False,False
+coffee,7,6,7,6,Healthy,Healthy,False,False
+soda,7,4,3,0,Low stock,Sold out,True,True
+water,6,7,0,1,Sold out,Low stock,False,False
+juice,6,3,3,3,Low stock,Low stock,True,False
+milk,6,4,4,3,Healthy,Low stock,False,False
+chips,4,3,2,2,Low stock,Low stock,False,False
+coffee,7,6,7,6,Healthy,Healthy,False,False
+soda,4,4,4,4,Healthy,Healthy,False,False
+water,7,7,4,4,Healthy,Healthy,True,True
+juice,7,7,4,4,Healthy,Healthy,False,False
+milk,4,3,0,0,Sold out,Sold out,True,True
+chips,4,4,4,4,Healthy,Healthy,False,False
+coffee,8,9,8,9,Healthy,Healthy,False,False
+soda,6,7,0,0,Sold out,Sold out,True,True
+water,5,5,2,2,Low stock,Low stock,False,False
+juice,6,3,0,0,Sold out,Sold out,True,False
+milk,6,6,2,2,Low stock,Low stock,True,True
+chips,4,3,2,1,Low stock,Low stock,False,False
+coffee,6,8,2,4,Low stock,Healthy,True,True
+soda,7,7,3,3,Low stock,Low stock,True,True
+water,6,5,0,0,Sold out,Sold out,True,True
+juice,7,7,3,3,Low stock,Low stock,False,False
+milk,5,4,5,4,Healthy,Healthy,False,False
+chips,4,4,4,4,Healthy,Healthy,False,False
+coffee,6,6,0,0,Sold out,Sold out,False,False

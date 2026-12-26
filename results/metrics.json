@@ -1,0 +1,13 @@
+{
+  "best_confidence": 0.5,
+  "count_error_items": 0.74,
+  "counts_within_1_item": 0.833,
+  "stock_status_accuracy": 0.892,
+  "shortage_accuracy": 0.925,
+  "real_shortages": 44,
+  "real_shortages_found": 38,
+  "false_shortage_alarms": 3,
+  "products_checked": 120,
+  "speed_fps": 9.6,
+  "speed_device": "CPU"
+}
