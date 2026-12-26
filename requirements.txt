@@ -1,0 +1,10 @@
+ultralytics==8.4.259
+streamlit==1.69.0
+opencv-python==5.1.0.95
+imageio[ffmpeg]
+pandas
+numpy
+matplotlib
+reportlab
+jupyter
+pytest
