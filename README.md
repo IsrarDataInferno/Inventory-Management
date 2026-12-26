@@ -20,6 +20,7 @@ Click **Load the demo day** on the first page. The trained model is included, so
 ## Run the notebook
 
 ```
+pip install -r requirements-notebook.txt
 jupyter notebook Inventory_Monitoring.ipynb
 ```
 
@@ -43,6 +44,15 @@ remove the `#` before `!pip install` in the first code cell, and choose a GPU ru
 | `models/best.pt` | Trained YOLOv8 model |
 | `demo/` | Demo recordings and sample sales list |
 | `results/` | Charts and scores from the notebook |
+
+## Deploy on Streamlit Community Cloud
+
+1. Put all files of this folder in the main (top) level of a GitHub repository.
+2. On share.streamlit.io click **Create app** and choose the repository, branch `main` and file `app.py`.
+3. In **Advanced settings** choose Python 3.12, then deploy.
+
+The online app is a demo: all visitors share one database, and saved audits can be lost when the app restarts.
+Run it on your own computer for real daily use.
 
 ## Use your own products
 
