@@ -1,7 +1,7 @@
 # Inventory Monitoring
 
 Smart shelf audit, sales reconciliation and refill reporting for a mini mart.
-Atomcamp AI Bootcamp final project by Muhammad Ahmad (Computer Vision track).
+Atomcamp AI Bootcamp final project (Computer Vision track).
 
 ## Run the dashboard
 
